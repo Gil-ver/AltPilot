@@ -33,17 +33,13 @@
 
 ## 截图
 
-**长按 Alt · 语音输入**
+**长按 Alt · 语音输入**（准备中 → 正在听 → 识别结果）
 
-![长按 Alt 语音输入](images/long-press.png)
+<img src="images/long-press.png" width="840" alt="长按 Alt 语音输入">
 
-**双击 Alt · 图文面板**（OCR、图片翻译、文字翻译、语音转文字）
+**双击 Alt · 图文面板**（截图 OCR · 图片翻译 · 文字翻译 · 语音转文字）
 
-![图文面板](images/panel.png)
-
-**设置 · API 页**
-
-![设置 API](images/settings.png)
+<img src="images/panel.png" width="290" alt="图文面板">
 
 ---
 
